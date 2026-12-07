@@ -1,0 +1,180 @@
+/* BEM-klasser för Alan Turing-projektet */
+.bio-card {
+	padding: 1.5rem;
+	border: 1px solid #d5dce5;
+	border-radius: 0.75rem;
+	background: #fff;
+	box-shadow: 0 0.25rem 0.75rem rgb(20 35 55 / 8%);
+}
+
+.bio-card--featured {
+	border-color: #2529a6;
+	background: #f0f7ff;
+}
+
+.bio-card__title,
+.project-box__title,
+.ethics-section__title {
+	margin-top: 0;
+	color: #173b63;
+}
+
+.bio-card__figure {
+	margin: 0 0 1rem;
+}
+
+.bio-card__image {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	border-radius: 0.5rem;
+}
+
+.bio-card__caption {
+	margin-top: 0.5rem;
+	color: #526370;
+	font-size: 0.9rem;
+}
+
+.bio-card__text,
+.project-box__text,
+.ethics-section__text,
+.page-text {
+	line-height: 1.65;
+}
+
+.bio-card__button,
+.project-box__action,
+.contact-form__submit {
+	display: inline-block;
+	padding: 0.65rem 1rem;
+	border: 0;
+	border-radius: 0.4rem;
+	background: #245f98;
+	color: #fff;
+	font: inherit;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.bio-card__button:hover,
+.project-box__action:hover,
+.contact-form__submit:hover {
+	background: #174570;
+}
+
+.bio-card__button:focus-visible,
+.project-box__action:focus-visible,
+.contact-form__submit:focus-visible {
+	outline: 3px solid #f2b84b;
+	outline-offset: 3px;
+}
+
+.bio-card__output,
+.project-box__output {
+	margin-top: 1rem;
+	padding: 0.75rem 1rem;
+	border-left: 4px solid #4d86b8;
+	background: #f3f6f9;
+}
+
+.skills-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.skills-table th,
+.skills-table td {
+	padding: 0.75rem;
+	border: 1px solid #d5dce5;
+	text-align: left;
+}
+
+.skills-table th {
+	background: #edf3f8;
+	color: #173b63;
+}
+
+.project-box {
+	padding: 1.25rem;
+	border: 1px solid #d5dce5;
+	border-radius: 0.65rem;
+	background: #fff;
+}
+
+.project-box--featured {
+	border-color: #d29a32;
+	box-shadow: 0 0.25rem 0.75rem rgb(20 35 55 / 10%);
+}
+
+.timeline-list {
+	margin: 0;
+	padding-left: 1.5rem;
+	border-left: 2px solid #9bb7ce;
+	list-style: none;
+}
+
+.timeline-list__item {
+	position: relative;
+	padding: 0 0 1.25rem 0.75rem;
+}
+
+.timeline-list__item::before {
+	position: absolute;
+	top: 0.35rem;
+	left: -1.92rem;
+	width: 0.7rem;
+	height: 0.7rem;
+	border-radius: 50%;
+	background: #245f98;
+	content: "";
+}
+
+.ethics-section {
+	padding: 1.5rem;
+	border-radius: 0.65rem;
+	background: #f3f6f9;
+}
+
+.contact-form {
+	display: grid;
+	gap: 1rem;
+	max-width: 42rem;
+}
+
+.contact-form__group {
+	display: grid;
+	gap: 0.4rem;
+}
+
+.contact-form__group input,
+.contact-form__group textarea,
+.contact-form__group select {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.65rem;
+	border: 1px solid #9aa8b5;
+	border-radius: 0.35rem;
+	font: inherit;
+}
+
+.contact-form__fieldset {
+	padding: 1rem;
+	border: 1px solid #c5ced8;
+	border-radius: 0.45rem;
+}
+
+.contact-form__submit {
+	justify-self: start;
+}
+
+.page-title {
+	margin-bottom: 0.75rem;
+	color: #173b63;
+	line-height: 1.2;
+}
+
+.page-text {
+	max-width: 70ch;
+	color: #344454;
+}
